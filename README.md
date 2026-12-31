@@ -1,3 +1,5 @@
+<img src="docs/project-icon.png" width="64" height="64" alt="二十不惑图标">
+
 # 二十不惑产品介绍站
 
 二十不惑长页的脱敏模板，展示课程路径、阶段安排、导师卡片和 FAQ。演示内容为虚构示例。
